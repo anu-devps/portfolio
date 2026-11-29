@@ -46,6 +46,10 @@ nav a:hover {
 section {
     padding: 100px 10% 60px;
     min-height: 100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
     text-align: center;
 }
 
@@ -135,5 +139,9 @@ section p {
 
     nav ul.show {
         display: flex;
+    }
+    section{
+        min-height:auto;
+        padding:70px 6% 30px;
     }
 }
