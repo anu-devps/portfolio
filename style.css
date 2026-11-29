@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.6;
+}
+
+/* Navbar */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #1e293b;
+    padding: 15px 0;
+    z-index: 100;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Sections */
+section {
+    padding: 100px 10% 60px;
+    min-height: 100vh;
+    text-align: center;
+}
+
+section h2 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+section h3 {
+    margin-top: 15px;
+    color: #f8fafc;
+}
+
+section p {
+    margin-top: 8px;
+}
+
+/* Home */
+#home {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#home h1 {
+    font-size: 56px;
+    color: #38bdf8;
+}
+
+/* Skills list */
+#skills ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+#skills li {
+    background: #1e293b;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: 1px solid #38bdf8;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        font-size: 13px;
+    }
+
+    #home h1 {
+        font-size: 38px;
+    }
+}
+.profile-pic {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #38bdf8;
+    margin-bottom: 20px;
+}
+.menu-btn {
+    display: none;
+    color: #38bdf8;
+    font-size: 28px;
+    cursor: pointer;
+    padding: 0 20px;
+}
+
+@media (max-width: 768px) {
+    .menu-btn {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        padding: 15px 0;
+    }
+
+    nav ul.show {
+        display: flex;
+    }
+}
